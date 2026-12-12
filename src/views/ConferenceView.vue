@@ -45,40 +45,6 @@
 
         <!-- Info Sections -->
         <div class="info-sections mt-5">
-          <!-- New Registration Section -->
-          <div class="registration-section my-5 py-5">
-            <b-card no-body class="shadow-lg border-0 overflow-hidden">
-              <b-row no-gutters>
-                <b-col md="7" class="p-3 p-md-5 d-flex flex-column justify-content-center">
-                  <h3 class="mb-4 fs-2 fw-bold" style="color: #003366;">{{ $t('conference.registration.title') }}</h3>
-                  <p class="text-muted mb-4 fs-5">
-                    {{ $t('conference.registration.description') }}
-                  </p>
-                  <div class="mb-4 d-flex align-items-center flex-wrap">
-                    <b-button :href="info.registration.url" target="_blank" variant="primary" size="lg" class="me-3 mb-2">
-                      <i class="fas fa-edit me-2"></i> {{ $t('conference.registration.button_register') }}
-                    </b-button>
-                    <b-button :href="info.registration.inquiryUrl" target="_blank" size="lg" class="mb-2 btn-contact">
-                      <i class="fas fa-question-circle me-2"></i> {{ $t('conference.registration.button_inquiry') }}
-                    </b-button>
-                  </div>
-                  <hr class="my-4">
-                  <div>
-                    <h5 class="h5 text-uppercase text-muted mb-3">{{ $t('conference.registration.contact_title') }}</h5>
-                    <a href="mailto:tgdirc.ncu@gmail.com" class="link-dark text-decoration-none contact-link">
-                      <i class="fas fa-envelope me-2 text-primary"></i> <span class="fs-5">tgdirc.ncu@gmail.com</span>
-                    </a>
-                  </div>
-                </b-col>
-                <b-col md="5" class="d-flex align-items-center justify-content-center p-3 p-md-5" style="background-color: #f8f9fa;">
-                  <div class="text-center">
-                    <img :src="getImageUrl('qr/qr-registration.png')" :alt="$t('conference.registration.qr_alt')" class="qr-code-large img-fluid rounded">
-                    <p class="text-muted small mt-3">{{ $t('conference.registration.qr_caption') }}</p>
-                  </div>
-                </b-col>
-              </b-row>
-            </b-card>
-          </div>
           
           <!-- Online Meeting Link Section (commented out: no online meeting currently) -->
           <!--

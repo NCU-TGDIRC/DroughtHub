@@ -6,7 +6,7 @@ const SITE_NAME = '國立中央大學台灣與全球乾旱調查研究中心'
 const routes = [
   {
     path: '/',
-    redirect: '/cesr2026'
+    redirect: '/cesr2027'
   },
   {
     path: '/home',
@@ -63,12 +63,21 @@ const routes = [
     }
   },
   {
+    path: '/cesr2027',
+    name: 'cesr2027',
+    component: () => import('../views/ConferenceView2027.vue'),
+    meta: {
+      title: `CESR 2027 研討會 | ${SITE_NAME}`,
+      description: '2027 第三屆氣候極端與社會韌性國際論壇（CESR 2027）議程、講者、報名與相關資訊。'
+    }
+  },
+  {
     path: '/cesr2026',
     name: 'cesr2026',
     component: () => import('../views/ConferenceView2026.vue'),
     meta: {
       title: `CESR 2026 研討會 | ${SITE_NAME}`,
-      description: '2026 年氣候與環境永續研究研討會（CESR 2026）議程、報名與相關資訊。'
+      description: '2026 第二屆氣候極端與社會韌性國際論壇（CESR 2026）議程、講者與相關資訊。'
     }
   },
   {

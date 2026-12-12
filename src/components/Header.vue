@@ -24,7 +24,7 @@
           <b-nav-item to="/team" @click="closeNav">{{ $t('header.nav.team') }}</b-nav-item>
           <b-nav-item to="/research-data" @click="closeNav">{{ $t('header.nav.researchData') }}</b-nav-item>
           <b-nav-item to="/conferences" @click="closeNav">{{ $t('header.nav.conferences') }}</b-nav-item>
-          <b-nav-item to="/cesr2026" @click="closeNav">{{ $t('header.nav.icqab') }}</b-nav-item>
+          <b-nav-item to="/cesr2027" @click="closeNav">{{ $t('header.nav.icqab') }}</b-nav-item>
           <b-nav-item @click.prevent="switchLanguage" class="lang-switcher">{{ $t('header.nav.language') }}</b-nav-item>
           <b-nav-item class="search-icon-item ms-lg-3" @click.prevent="openSearch">
             <div class="search-icon">
@@ -95,7 +95,7 @@ export default {
         { to: '/team', label: this.$t('header.nav.team') },
         { to: '/research-data', label: this.$t('header.nav.researchData') },
         { to: '/conferences', label: this.$t('header.nav.conferences') },
-        { to: '/cesr2026', label: this.$t('header.nav.icqab') }
+        { to: '/cesr2027', label: this.$t('header.nav.icqab') }
       ];
       pages.forEach((page) => {
         index.push({

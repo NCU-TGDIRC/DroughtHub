@@ -17,9 +17,6 @@
           <a href="#" @click.prevent="scrollToSection('section-accordion')" :class="['anchor-tab', { active: activeSection === 'accordion' }]">
             {{ $i18n.locale === 'zh-TW' ? '會議資訊' : 'Info' }}
           </a>
-          <a href="#" @click.prevent="scrollToSection('section-registration')" :class="['anchor-tab', { active: activeSection === 'registration' }]">
-            {{ $i18n.locale === 'zh-TW' ? '報名' : 'Register' }}
-          </a>
           <a href="#" @click.prevent="scrollToSection('section-venue')" :class="['anchor-tab', { active: activeSection === 'venue' }]">
             {{ $i18n.locale === 'zh-TW' ? '地點' : 'Venue' }}
           </a>
@@ -224,41 +221,6 @@
 
         <!-- Info Sections -->
         <div class="info-sections mt-5">
-          <!-- New Registration Section -->
-          <div id="section-registration" class="registration-section my-5 py-5 fade-in-section">
-            <b-card no-body class="shadow-lg border-0 overflow-hidden registration-card-gradient">
-              <b-row no-gutters>
-                <b-col md="7" class="p-5 d-flex flex-column justify-content-center">
-                  <h3 class="mb-4 fs-2 fw-bold" style="color: var(--color-primary);">{{ $t('conference2026.registration.title') }}</h3>
-                  <p class="text-muted mb-4 fs-5">
-                    {{ $t('conference2026.registration.description') }}
-                  </p>
-                  <div class="mb-4 d-flex align-items-center flex-wrap">
-                    <b-button :href="info.registration.url" target="_blank" size="lg" class="me-3 mb-2 btn-register-primary">
-                      <i class="fas fa-edit me-2"></i> {{ $t('conference2026.registration.button_register') }}
-                    </b-button>
-                    <b-button :href="info.registration.inquiryUrl" target="_blank" size="lg" class="mb-2 btn-contact">
-                      <i class="fas fa-question-circle me-2"></i> {{ $t('conference2026.registration.button_inquiry') }}
-                    </b-button>
-                  </div>
-                  <hr class="my-4">
-                  <div>
-                    <h5 class="h5 text-uppercase text-muted mb-3">{{ $t('conference2026.registration.contact_title') }}</h5>
-                    <a href="mailto:tgdirc.ncu@gmail.com" class="link-dark text-decoration-none contact-link">
-                      <i class="fas fa-envelope me-2" style="color: var(--color-accent);"></i>
-                      <span class="fs-5">tgdirc.ncu@gmail.com</span>
-                    </a>
-                  </div>
-                </b-col>
-                <b-col md="5" class="d-flex align-items-center justify-content-center p-5 registration-qr-panel">
-                  <div class="text-center">
-                    <img :src="getImageUrl('qr/qr-registration-2026.png')" :alt="$t('conference2026.registration.qr_alt')" class="qr-code-large img-fluid rounded">
-                    <p class="text-muted small mt-3">{{ $t('conference2026.registration.qr_caption') }}</p>
-                  </div>
-                </b-col>
-              </b-row>
-            </b-card>
-          </div>
           
           <!-- Online Meeting Link Section (commented out: no online meeting currently) -->
           <!--
@@ -372,14 +334,6 @@
       </b-container>
     </main>
 
-    <!-- Floating Register Button -->
-    <transition name="fade">
-      <a v-if="showBackToTop" :href="info.registration.url" target="_blank" rel="noopener noreferrer" class="floating-register-btn" :aria-label="$i18n.locale === 'zh-TW' ? '立即報名' : 'Register'">
-        <i class="fas fa-edit me-1"></i>
-        {{ $i18n.locale === 'zh-TW' ? '立即報名' : 'Register' }}
-      </a>
-    </transition>
-
     <!-- Back to Top Button -->
     <transition name="fade">
       <button v-if="showBackToTop" @click="scrollToTop" class="back-to-top-btn" aria-label="Back to top">
@@ -423,7 +377,6 @@ export default {
       const offset = 120;
       const sections = [
         { id: 'section-accordion', key: 'accordion' },
-        { id: 'section-registration', key: 'registration' },
         { id: 'section-venue', key: 'venue' }
       ];
       const scrollY = window.scrollY + offset;
@@ -593,32 +546,6 @@ export default {
 .fade-in-section.visible {
   opacity: 1;
   transform: translateY(0);
-}
-
-/* --- Floating Register Button --- */
-.floating-register-btn {
-  position: fixed;
-  bottom: 5rem;
-  right: 2rem;
-  height: 48px;
-  padding: 0 1.25rem;
-  border-radius: 24px;
-  background-color: var(--color-accent);
-  color: #fff !important;
-  font-weight: 700;
-  font-size: 0.9rem;
-  text-decoration: none;
-  display: flex;
-  align-items: center;
-  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
-  transition: background-color 0.3s ease, transform 0.3s ease;
-  z-index: 1000;
-}
-
-.floating-register-btn:hover {
-  background-color: var(--color-accent-dark);
-  transform: translateY(-3px);
-  color: #fff !important;
 }
 
 /* --- Page background gradient --- */

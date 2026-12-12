@@ -19,6 +19,7 @@ const ROUTES = [
   '/team',
   '/research-data',
   '/conferences',
+  '/cesr2027',
   '/cesr2026',
   '/cesr2025',
   '/icqab',

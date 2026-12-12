@@ -7,7 +7,7 @@
       "team": "Team",
       "researchData": "Key Finding",
       "conferences": "Conferences",
-      "icqab": "2026CESR",
+      "icqab": "2027CESR",
       "language": "中文"
     }
   },
@@ -502,6 +502,15 @@
         "description": "Drought, Heat Stress, and Human Livability in a Warming World",
         "link": "/cesr2025",
         "image": "carousel/cesr_pic1.jpg"
+      },
+      {
+        "year": "2026",
+        "title": "The Second International Forum on Climate Extremes and Societal Resilience (CESR 2026)",
+        "date": "November 3-5, 2026",
+        "location": "Taoyuan, Taiwan",
+        "description": "Drought, Heat Stress, and Human Livability in a Warming World",
+        "link": "/cesr2026",
+        "image": "conferences/cesr2026-cover.png"
       }
     ]
   },
@@ -1498,6 +1507,626 @@
                 {
                   "time": "Full Day",
                   "event": "One-day Yangmingshan Climate Monitoring Field Survey<br>Exploring human-environment adaptation mechanisms under extreme climate as a basis for building environmental resilience."
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "conference2027": {
+    "header": {
+      "date": "October 27-29, 2027 | National Central University, Taoyuan, Taiwan",
+      "title": "The Third International Forum on Climate Extremes and Societal Resilience:<br>Drought, Heat Stress, and Human Livability in a Warming World",
+      "subtitle": "(CESR 2027)"
+    },
+    "registration": {
+      "title": "Conference Registration & Contact Info",
+      "description": "Welcome to register online for CESR 2027. Click the button below or scan the QR code on the right to proceed to the registration page. If you have any questions, please feel free to contact us.",
+      "button_register": "Online Registration",
+      "button_inquiry": "Registration Inquiry Form",
+      "contact_title": "Contact Person",
+      "qr_alt": "Registration QR Code",
+      "qr_caption": "Scan QR Code to Register"
+    },
+    "online_participation": {
+      "title": "Online Participation Link",
+      "description": "Welcome to participate in CESR 2027 online. Please click the link below at the meeting time to enter the virtual meeting room.",
+      "button_link": "Enter Online Meeting"
+    },
+    "venue": {
+      "title": "Venue & Location",
+      "main_hall_title": " Center for Space and Remote Sensing Research, National Central University",
+      "host_by": "Hosted by:",
+      "co_hosted_by": "Co-hosted by:",
+      "advised_by": "Organized under the auspices of:",
+      "surroundings_map": "Surroundings Map",
+      "campus_map": "Campus Map"
+    },
+    "info": {
+      "shuttle": {
+        "title": "Shuttle Transportation",
+        "items": [
+          {
+            "date": "Oct. 28 (Thu.)",
+            "time": "08:00",
+            "route": "Hotel Kuva Chateau → CSRSR (NCU)"
+          },
+          {
+            "date": "Oct. 29 (Fri.)",
+            "time": "08:30",
+            "route": "Hotel Kuva Chateau → CSRSR (NCU)"
+          }
+        ]
+      },
+      "registration": {
+        "url": "https://forms.gle/L4ykQLgRgTiCAMB98",
+        "inquiryUrl": "https://forms.gle/DsWHSFQ9Aebw5fCu8"
+      },
+      "location": {
+        "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3616.958075318055!2d121.18223309678957!3d24.967540999999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x346823c26571829b%3A0x4405dd3d60240444!2z5Lit5aSu5aSn5a245aSq56m65Y-K6YGZ5ris56CU56m25Lit5b-D!5e0!3m2!1szh-TW!2stw!4v1761738883357!5m2!1szh-TW!2stw"
+      },
+      "host": {
+        "venue": "National Central University",
+        "mainVenue": "Room: TBA",
+        "hosts": [
+          {
+            "name": "Taiwan and Global Drought Investigation and Research Center (TGDIRC / DroughtHub)",
+            "logo": "logos/DroughtHub.jpg",
+            "alt": "DroughtHub Logo",
+            "style": "height: 35px; vertical-align: middle; margin-right: 5px;"
+          }
+        ],
+        "coHosts": [
+          {
+            "name": "Department of environmental protection, Taoyuan City Government",
+            "logo": "logos/桃園市環保局.png",
+            "alt": "Taoyuan EPB Logo",
+            "style": "height: 35px; vertical-align: middle; margin-right: 5px;"
+          },
+          {
+            "name": "Taiwan Group on Earth Observations (TGEO)",
+            "logo": "logos/tgeo_logo.png",
+            "alt": "TGEO Logo",
+            "style": "height: 25px; vertical-align: middle; margin-right: 5px;"
+          },
+          {
+            "name": "The Institution of Engineering and Technology (IET) – Taipei Local Network",
+            "logo": "logos/IET_Logo.png",
+            "alt": "IET Logo",
+            "style": "height: 25px; vertical-align: middle; margin-right: 5px;"
+          }
+        ],
+        "advisors": [
+          {
+            "name": "National Central University (NCU)",
+            "logo": "logos/logo.png",
+            "alt": "NCU Logo",
+            "style": "height: 35px; vertical-align: middle; margin-right: 5px;"
+          },
+          {
+            "name": "Taoyuan City Government",
+            "logo": "logos/桃園市.png",
+            "alt": "桃園市政府 Logo",
+            "style": "height: 40px; vertical-align: middle; margin-right: 5px;"
+          },
+          {
+            "name": "National Science and Technology Council",
+            "logo": "logos/nstc_logo.png",
+            "alt": "NSTC Logo",
+            "style": "height: 20px; vertical-align: middle; margin-right: 5px;"
+          },
+          {
+            "name": "Ministry of Agriculture",
+            "logo": "logos/agriculture_logo.jpg",
+            "alt": "農業部 Logo",
+            "style": "height: 40px; vertical-align: middle; margin-right: 5px;"
+          },
+          {
+            "name": "Ministry of Education",
+            "logo": "logos/教育部.png",
+            "alt": "教育部 Logo",
+            "style": "height: 40px; vertical-align: middle; margin-right: 5px;"
+          }
+        ]
+      }
+    },
+    "sections": [
+      {
+        "title": "Important Dates",
+        "content": "<div><ul class=\"styled-list\"><li><b>Abstract submission deadline:</b> September 25, 2027</li><li><b>Notification of abstract acceptance:</b> October 2, 2027</li><li><b>Registration Deadline:</b> October 9, 2027</li><li><b>Conference date:</b> October 28-29, 2027, with on-site registration beginning on October 27.</li></ul></div>"
+      },
+      {
+        "title": "Abstract Submission",
+        "content": "<div class=\"abstract-submission-section\"><p class=\"section-intro-text\">CESR 2027 invites researchers and practitioners to submit abstracts related to the conference themes. All abstracts must be written in English and submitted as a Word file via the Google Form below.</p><div class=\"info-blocks-row\"><div class=\"info-date-card\"><div class=\"info-date-icon\"><i class=\"fas fa-file-upload\"></i></div><div><div class=\"info-date-label\">Abstract Submission Deadline</div><div class=\"info-date-value date-red\">September 25, 2027</div></div></div><div class=\"info-date-card accent\"><div class=\"info-date-icon\"><i class=\"fas fa-bell\"></i></div><div><div class=\"info-date-label\">Acceptance Notification</div><div class=\"info-date-value\">October 2, 2027</div></div></div></div><h5 class=\"subsection-heading\"><i class=\"fas fa-list-ul me-2\"></i>Format Requirements</h5><ul class=\"format-req-list\"><li><b>Length: </b>One A4 page (incl. figures &amp; tables), 10-point font</li><li><b>File Format: </b>Microsoft Word (.docx)</li><li><b>Language: </b>English only</li><li><b>Title: </b>Concise &amp; descriptive; avoid abbreviations</li><li><b>Author Info: </b>Full name(s), affiliation(s), and corresponding author's email</li><li><b>Keywords: </b>3–5 keywords</li><li><b>Structure: </b>Background / Objectives → Methods → Results → Conclusions</li><li><b>Conference Theme: </b>Indicate the relevant theme (Themes 1–5)</li><li><b>Presentation Type: </b>Oral Presentation or Poster (subject to committee arrangement)</li><li>Please remove all page numbers before uploading</li></ul><div class=\"req-info-box\"><i class=\"fas fa-file-download me-2\"></i><a href=\"https://docs.google.com/document/d/1boa1V-u1rtDP8suWbo5hqCN12wVfH2WP/export?format=docx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"template-dl-link\">Download the official abstract template</a> (click to download Word file)</div><div class=\"submit-cta-box\"><a href=\"https://forms.gle/s4ybYZ4SCS2hj4B58\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"submit-cta-btn\"><i class=\"fas fa-cloud-upload-alt me-2\"></i>Upload Abstract</a><p class=\"submit-footnote\">* All accepted abstracts will be included in the CESR 2027 Abstract Book.</p></div></div>"
+      },
+      {
+        "title": "Registration Fee",
+        "content": "<div class=\"registration-fee-section\"><p class=\"section-intro-text\">All registration fees are in New Taiwan Dollars (NTD). The Early Bird rate is available for payments completed on or before <strong class=\"date-red\">October 1, 2027</strong>.<br><span class=\"highlight-note\" style=\"color: #d32f2f; font-weight: bold;\">On-site payment only accepts New Taiwan Dollars (NTD) cash.</span></p><div class=\"fee-table-wrapper\"><table class=\"fee-table\"><thead><tr><th class=\"fee-th-cat\">Category</th><th class=\"fee-th-price\">Early Bird<br><span class=\"fee-th-sub\">(Until October 1, 2027)</span></th><th class=\"fee-th-price\">Regular<br><span class=\"fee-th-sub\">(After October 1, 2027)</span></th></tr></thead><tbody><tr><td class=\"fee-td-cat\"><i class=\"fas fa-globe me-2\" style=\"color:#003366;\"></i>International Participants</td><td class=\"fee-td-early\">NTD 6,500</td><td class=\"fee-td-regular\">NTD 9,800</td></tr><tr class=\"fee-tr-alt\"><td class=\"fee-td-cat\"><i class=\"fas fa-map-marker-alt me-2\" style=\"color:#d4a373;\"></i>Domestic Participants (Taiwan)</td><td class=\"fee-td-early\">NTD 4,200</td><td class=\"fee-td-regular\">NTD 7,500</td></tr><tr><td class=\"fee-td-cat\"><i class=\"fas fa-user-graduate me-2\" style=\"color:#6f42c1;\"></i>Students (Full-time)</td><td class=\"fee-td-early\">NTD 3,000</td><td class=\"fee-td-regular\">NTD 4,500</td></tr></tbody></table></div><h5 class=\"subsection-heading\"><i class=\"fas fa-credit-card me-2\"></i>Payment Methods</h5><div class=\"payment-methods-row\"><div class=\"payment-method-card\"><div class=\"payment-method-header\"><i class=\"fas fa-university me-2\"></i>Taiwan Participants — Bank Transfer (ATM / Wire)</div><ul class=\"payment-detail-list\"><li><span class=\"detail-label\">Account Name: </span>Taiwan Group on Earth Observations</li><li><span class=\"detail-label\">Account Number: </span>0473-940-012823</li><li><span class=\"detail-label\">Bank: </span>E. SUN BANK (808) ; Lisin Branch ; Branch No. 0473</li><li>ATM transfer: provide last 5 digits of source account; Wire transfer: include your name in memo</li><li>Please include the last 5 digits of the transfer when completing the registration form</li></ul><p class=\"payment-note-inline\"><i class=\"fas fa-info-circle me-1 text-muted\"></i>Credit card payment will not be available for this conference.</p></div><div class=\"payment-method-card\"><div class=\"payment-method-header\"><i class=\"fas fa-money-bill-wave me-2\"></i>International Participants — On-site Cash Payment</div><ul class=\"payment-detail-list\"><li><span style=\"color: #d32f2f; font-weight: bold;\">On-site registration only accepts New Taiwan Dollars (NTD) cash</span></li></ul></div></div><div class=\"fee-includes-box\"><i class=\"fas fa-check-circle me-2\"></i><strong>Registration fee includes: </strong>access to all sessions, coffee breaks, conference materials, and the conference banquet dinner.</div></div>"
+      },
+      {
+        "title": "Introduction",
+        "content": "<p>The Taiwan and Global Drought Investigation and Research Center (TGDIRC / DroughtHub), established in 2025 and led by the Center for Space and Remote Sensing Research at National Central University, is dedicated to integrating research and development for global drought monitoring, early warning systems, and adaptation strategies. The core mission of the center is to address the increasingly severe challenges of global climate change, particularly the profound impacts of extreme climate events like droughts and heat stress on human society.</p><p>The Sixth Assessment Report of the Intergovernmental Panel on Climate Change (IPCC) clearly states that global warming will lead to more frequent and severe drought events. It is projected that by 2050, over 5 billion people worldwide will face water shortages. As a high-risk region for climate change, Taiwan has deeply experienced this trend in recent years: the centennial drought in 2021 caused a nationwide water supply crisis with economic losses exceeding NT$100 billion; the record-breaking extreme heat events in 2023 not only impacted the energy system but also directly threatened public health and quality of life.</p><p>In the face of these unprecedented challenges, the efforts of a single country or institution are no longer sufficient. The international scientific community widely recognizes that only through cross-border, interdisciplinary collaborative research and knowledge sharing can effective solutions be developed. TGDIRC was established against this backdrop, aiming to build an integrated international research platform.</p><p>Since its inception, TGDIRC has actively established cooperative relationships with top international institutions such as the National Drought Mitigation Center (NDMC) in the United States, the Commonwealth Scientific and Industrial Research Organisation (CSIRO) in Australia, and the European Climate Adaptation Platform. It also participates in relevant initiatives from the United Nations Office for Disaster Risk Reduction (UNDRR) and the World Meteorological Organization (WMO). At the same time, the center has established research partnerships with countries in the Asia-Pacific region facing similar challenges, including Japan, South Korea, Australia, India, and Vietnam.</p><p>To establish a permanent international academic exchange and policy dialogue platform that gathers the wisdom of top global experts in climate extremes, societal resilience, and human livability, TGDIRC has specially planned the first “International Forum on Climate Extremes and Societal Resilience.” This forum aims to become a major annual event in the field of climate science in the Asia-Pacific region and globally, establishing a long-term mechanism for promoting international cooperation, fostering knowledge innovation, and strengthening the scientific basis for policymaking.</p><p>Through this forum, we hope not only to showcase Taiwan's strength and international contributions in the field of climate science research but also to provide innovative solutions for the global community to face the challenges of climate change, working together to maintain a livable environment for humanity in a warming world."
+      },
+      {
+        "title": "Objectives",
+        "content": "<p>This forum is committed to developing the world's most influential research exchange platform on climate extremes and societal resilience, bringing together top interdisciplinary expert wisdom to provide innovative solutions for human sustainability in a warming world. The conference will be held in-person, emphasizing deep face-to-face exchanges and the development of collaborative networks. Paper submissions will use an English abstract system to ensure a high degree of integration in international academic exchange.</p><p>The forum focuses on core issues such as drought monitoring and early warning, health impacts of heat stress, water resource security, agricultural resilience, ecosystem adaptation, energy system stability, urban climate governance, and disaster risk management, aiming to establish a complete knowledge chain from scientific research to policy implementation. Based on TGDIRC's founding mission to \"promote global climate resilience and safeguard a livable future for humanity,\" this forum has the following strategic objectives and core values:</p><ol><li><b>Leading Global Climate Science</b><br>Special emphasis is placed on integrating cutting-edge technologies like artificial intelligence, satellite remote sensing, and big data analytics to establish a next-generation, long-term, and real-time climate monitoring and early warning system. We invite top global scientists to jointly explore the theoretical and practical optimization of these systems. By promoting forward-looking practical technology applications and deep dialogue with theory, we aim to set a new benchmark for global research on climate extremes, transitioning from a follower to a leader in scientific innovation. We will shift from responding to challenges to predicting them and establishing diverse solutions.</li><li><b>Building an International Scientific Research Ecosystem</b><br>Taiwan holds a unique geographical and research advantage in climate studies. This forum will connect with the international academic community to establish interdisciplinary strategic partnerships, making Taiwan a hub for climate science in the Asia-Pacific region. Through the TGDIRC platform, we will deepen strategic partnerships with top research institutions in the US, Europe, and Australia, establish a permanent global expert network, promote long-term research cooperation, and encourage dialogue between young scholars and the international community. The goal is to shape Taiwan into a bridge for knowledge and policy exchange in global climate governance and to enhance Taiwan's voice and influence on international climate governance issues.</li><li><b>Enhancing National Climate Resilience</b><br>Establish a complete transformation mechanism from \"science → policy → practice,\" effectively translating scientific results into practical policy recommendations and assisting the government in implementing them in society and industry. Provide the government with forward-looking climate adaptation strategies, shifting from reactive responses to proactive prevention. When future climate change disasters occur, Taiwan can transform from being merely a victim to a solution provider, becoming a model case for global climate resilience governance.</li><li><b>Promoting the Realization of Sustainable Development Goals</b><br>Closely align with the UN 2030 Agenda for Sustainable Development, particularly addressing SDG 6 (Clean Water and Sanitation), SDG 11 (Sustainable Cities and Communities), SDG 13 (Climate Action), and SDG 15 (Life on Land). Propose breakthrough solutions in areas such as water resources, urban resilience, climate change response, and environmental protection to ensure that the conference outcomes have a substantial impact on the sustainable development agenda and demonstrate Taiwan's tangible contribution to global sustainable development.</li><li><b>Catalyzing Interdisciplinary Innovation and Integration</b><br>Solving climate challenges relies not only on in-depth exploration within a single discipline. By breaking traditional disciplinary boundaries, we will promote deep integration between climate science, public health, sociology, economics, and engineering technology. We will cultivate a new generation of climate experts with systemic thinking, foster new frontiers of research knowledge and innovative policy strategic frameworks, and drive solutions from single-point breakthroughs to systemic innovation.</li><li><b>Establishing a Global Knowledge Sharing Mechanism</b><br>Create an open international research platform to incentivize cross-national research team exchanges and collaboration. Promote data sharing, technology transfer, and talent exchange to ensure that climate science research results can be rapidly transformed into global public welfare, allowing scientific knowledge to truly serve the construction of a community with a shared future for mankind.</li></ol>"
+      },
+      {
+        "title": "Expected Impacts",
+        "content": "<ol><li><b>Constructing a Global Climate Resilience Research Ecosystem</b><br>Deepen strategic partnerships between Taiwan and top global climate research institutions, including the US National Drought Mitigation Center, the European Climate Adaptation Platform, and Australia's CSIRO, to establish a permanent international expert network. The forum platform is expected to initiate at least 5 major international cooperation projects, making Taiwan a core hub for climate extreme event research in the Asia-Pacific region and significantly enhancing our country's voice and influence in international climate science.</li><li><b>Catalyzing Breakthroughs in Interdisciplinary Innovative Research</b><br>Through in-depth group discussions on eight core themes (drought monitoring and early warning, health impacts of heat stress, water resource resilience, agricultural adaptation, ecosystem protection, energy security, urban climate governance, and disaster risk management), we will break traditional disciplinary boundaries. This will promote innovative integration between climate science and fields like public health, sociology, economics, and artificial intelligence. We anticipate generating over 10 breakthrough interdisciplinary research proposals, providing original Taiwanese solutions to global climate challenges.</li><li><b>Enhancing National Climate Adaptation Governance Capacity</b><br>Focusing on the dual threats of drought and heat stress faced by Taiwan, the forum will conduct in-depth discussions on key issues such as the establishment of early warning systems, smart water resource management, urban heat island mitigation, agricultural resilience enhancement, and health protection mechanisms. By establishing a complete transformation mechanism from \"science → policy → practice,\" we will provide the government with forward-looking and actionable climate adaptation strategies. This is expected to reduce socioeconomic losses from extreme climate events by over 30% and develop Taiwan into a model case for global climate resilience governance.</li><li><b>Boosting International Academic Impact</b><br>Establish a rigorous international peer-review mechanism and compile a \"Special Issue on Climate Extremes and Societal Resilience,\" meeting the standards of top international journals. Outstanding research results will be recommended for publication in high-impact journals, with an expectation of producing 5 or more SCI papers with a total impact factor exceeding 10. Simultaneously, an annual TGDIRC report mechanism will be established to serve as an important reference for global climate policymaking, significantly enhancing the international academic standing and practical impact of Taiwan's climate science research.</li><li><b>Cultivating Next-Generation Climate Science Leaders</b><br>Provide opportunities for graduate students and young scholars from home and abroad to engage in deep exchanges with top international experts, establishing a global talent cultivation network. The \"Young Scholar Best Paper Award\" and \"International Exchange Scholarship\" will be established to support outstanding talent for cooperative research abroad for six months or more. We expect to cultivate over 50 climate experts with an international perspective and systemic thinking, laying a solid talent foundation for the long-term development of climate science in Taiwan.</li><li><b>Establishing a Sustainable Knowledge Sharing Mechanism</b><br>Construct an open online research platform to promote the real-time sharing of global climate data, monitoring technologies, and adaptation strategies. Establish a TGDIRC digital knowledge base to house research findings related to global drought and heat stress, becoming a vital resource center for the international climate science community. Through the regular publication of the \"Global Climate Extreme Events Monitoring Report,\" we will provide scientific decision support to international organizations such as the United Nations and the World Bank, demonstrating Taiwan's substantial contribution to global climate governance.</li></ol>"
+      },
+      {
+        "title": "Conference Themes",
+        "content": "<ul class=\"themes-list\"><li class=\"accent-box\"><h4>Theme 1: Drought Monitoring and Early Warning Technologies</h4><p>Drought is one of the most destructive natural disasters globally, with impacts spanning agricultural production, water resource management, and energy supply, potentially causing huge damage to ecosystem stability and socioeconomic development. As extreme climate change leads to drastic environmental shifts, the frequency and intensity of drought events are gradually increasing. Establishing systematic and scientific drought monitoring and early warning technologies has become an urgent international research and policy need. This theme will focus on the integration and application of multi-source data, including satellite monitoring, ground observation networks, and climate change simulations, to enhance real-time monitoring and prediction capabilities of the drought development process.<br>Topics will include, but are not limited to:<br>1. Innovative applications of monitoring technologies<br>2. Design, comparison, and improvement of drought indices<br>3. Application of AI and big data analytics in drought monitoring and early warning<br>4. Establishment of cross-regional drought monitoring platforms and decision support systems<br>5. Methods for assessing drought impacts on agriculture and ecosystems<br>6. Climate model simulation and drought event prediction</p></li><li class=\"accent-box\"><h4>Theme 2: Urban Heat Island Effect and Climate Adaptation</h4><p>Rapid urbanization and intensifying global warming have made the Urban Heat Island (UHI) effect a major challenge for densely populated areas, as it exacerbates energy demand, strains infrastructure, and affects residents' health and social safety. This theme focuses on the causes of the UHI effect, monitoring technologies, and multi-level adaptation strategies, aiming to establish a comprehensive response that integrates scientific foundations, engineering techniques, and social governance.<br>Topics will include, but are not limited to:<br>1. Mechanisms and driving factors of the UHI effect<br>2. Application of digital technologies in urban heat monitoring<br>3. Urban climate simulation and heatwave impact prediction models<br>4. The role of smart city technologies in cooling and energy conservation<br>5. Effectiveness evaluation of urban renewal and land use planning in mitigating the UHI effect<br>6. Sustainable development through the combination of digital technology and green architecture</p></li><li class=\"accent-box\"><h4>Theme 3: Climate Policy, Water Resource Management, and Societal Resilience</h4><p>Climate change is drastically affecting the stability of the water cycle system, with water resource issues becoming increasingly severe due to droughts, floods, and environmental pollution. How to enhance societal resilience and adaptability through forward-looking climate policies and effective water resource management has become a crucial issue for all nations. This theme will focus on interdisciplinary governance and collaboration among multiple stakeholders, addressing policy, management, and social innovation to establish a fair and sustainable water resource governance framework.<br>Topics will include, but are not limited to:<br>1. Water resource governance policies and institutional design under climate change; interdisciplinary resilience integrating hydrology, public policy, economics, and sociology<br>2. Cooperative mechanisms for trans-basin or transnational water resource management<br>3. Application of smart water grids, IoT, and AI in water resource regulation<br>4. Adaptation strategies involving groundwater development, reclaimed water use, and non-conventional water resources<br>5. Water resource risk management and social equity<br>6. Resilience assessment and decision support methods for water resources in the face of extreme droughts and floods</p></li><li class=\"accent-box\"><h4>Theme 4: Health Impacts of Climate Change</h4><p>Climate change has become one of the most severe public health challenges of the 21st century. Extreme heat, droughts, water shortages, and other extreme weather events are directly or indirectly threatening human health and social development. Climate impacts lead to issues such as heatstroke, cardiovascular diseases, the spread of infectious diseases, and deteriorating food and nutrition security, exacerbating health inequalities and placing vulnerable populations at higher risk, which can cause potential fluctuations and impacts on social stability. This theme focuses on scientific research, health risk assessment, and policy implementation, soliciting interdisciplinary research findings and case studies to promote the development of health-oriented climate adaptation strategies.<br>Topics will include, but are not limited to:<br>1. Impact assessment of high temperatures and heatwaves on cardiovascular and respiratory diseases<br>2. Climate change and the epidemiology of infectious diseases<br>3. Research on mental health and social stress under climate impacts<br>4. Building the climate resilience of healthcare systems<br>5. The relationship between climate change and public health management risks<br>6. Application of protective measures for vulnerable populations' health</p></li><li class=\"accent-box\"><h4>Theme 5: Economic Impact Assessment of Extreme Climate Events</h4><p>Extreme climate events such as droughts, floods, heatwaves, and hurricanes not only cause direct damage to infrastructure and production systems but also have profound economic impacts through supply chain disruptions, energy price volatility, labor losses, and rising insurance costs. Quantifying and assessing these impacts, and further proposing specific financial, policy, and market response measures, is a crucial foundation for enhancing societal resilience. This thematic session focuses on the economic risk assessment and adaptation strategies for diverse industries, production supply chains, and market environments under extreme climate conditions.<br>Topics will include, but are not limited to:<br>1. Disaster risk models, actuarial science, and reinsurance mechanism design<br>2. The impact of climate events on energy markets, agricultural output, and supply chains<br>3. Economic risk assessment within the ESG framework<br>4. Economic vulnerability and adaptation strategies for SMEs and local communities facing extreme climate events<br>5. The impact of climate migration and population displacement on labor markets and local economies<br>6. Resilience and recovery of urban, community, or market environments under climate impacts</p></li></ul>"
+      },
+      {
+        "title": "Conference Information",
+        "isStructured": true,
+        "content": {
+          "intro": "2027 International Forum on Climate Extremes and Societal Resilience: Drought, Heat, and Human Livability in a Warming World <br>2nd International Forum on Climate Extremes and Societal Resilience: Drought, Heat, and Human Livability in a Warming World",
+          "details": [
+            {
+              "label": "Conference Dates",
+              "value": "October 28 (Thursday) – October 29 (Friday), 2027"
+            },
+            {
+              "label": "Venue",
+              "value": "Center for Space and Remote Sensing Research, National Central University"
+            },
+            {
+              "label": "Advisors",
+              "value": "National Central University (NCU)<br>Taoyuan City Government<br>National Science and Technology Council (NSTC)"
+            },
+            {
+              "label": "Organizer",
+              "isOrganizer": true,
+              "items": [
+                {
+                  "name": "Taiwan and Global Drought Investigation and Research Center (TGDIRC / DroughtHub)",
+                  "logo": "logos/DroughtHub.jpg",
+                  "alt": "DroughtHub Logo",
+                  "style": "height: 35px; vertical-align: middle; margin-right: 5px;"
+                }
+              ]
+            },
+            {
+              "label": "Co-organizers",
+              "isOrganizer": true,
+              "items": [
+                {
+                  "name": "Department of environmental protection, Taoyuan City Government",
+                  "logo": "logos/桃園市環保局.png",
+                  "alt": "Taoyuan EPB Logo",
+                  "style": "height: 35px; vertical-align: middle; margin-right: 5px;"
+                },
+                {
+                  "name": "Taiwan Group on Earth Observations (TGEO)",
+                  "logo": "logos/tgeo_logo.png",
+                  "alt": "TGEO Logo",
+                  "style": "height: 25px; vertical-align: middle; margin-right: 5px;"
+                },
+                {
+                  "name": "The Institution of Engineering and Technology (IET) – Taipei Local Network",
+                  "logo": "logos/IET_Logo.png",
+                  "alt": "IET Logo",
+                  "style": "height: 20px; vertical-align: middle; margin-right: 5px;"
+                }
+              ]
+            },
+            {
+              "label": "Organized under the auspices of:",
+              "isOrganizer": true,
+              "items": [
+                {
+                  "name": "National Central University (NCU)",
+                  "logo": "logos/logo.png",
+                  "alt": "NCU Logo",
+                  "style": "height: 35px; vertical-align: middle; margin-right: 5px;"
+                },
+                {
+                  "name": "Taoyuan City Government",
+                  "logo": "logos/桃園市.png",
+                  "alt": "桃園市政府 Logo",
+                  "style": "height: 40px; vertical-align: middle; margin-right: 5px;"
+                },
+                {
+                  "name": "National Science and Technology Council",
+                  "logo": "logos/nstc_logo.png",
+                  "alt": "NSTC Logo",
+                  "style": "height: 20px; vertical-align: middle; margin-right: 5px;"
+                },
+                {
+                  "name": "Ministry of Agriculture",
+                  "logo": "logos/agriculture_logo.jpg",
+                  "alt": "農業部 Logo",
+                  "style": "height: 40px; vertical-align: middle; margin-right: 5px;"
+                }
+              ]
+            },
+            {
+              "label": "Conference Chairs",
+              "value": "Chair Professorship. Yuei-An Liou"
+            }
+          ]
+        }
+      },
+      {
+        "title": "Advisor board",
+        "isEditorialBoard": true,
+        "content": {
+          "advisors": [
+            {
+              "name": "Dara Entekhabi",
+              "title": "Professor / Fellow  \n  Professor, M.I.T. & Fellow of the National Academy of Engineering (NAE)",
+              "image": "people/Gemini_Dara Entekhabi.png"
+            },
+            {
+              "name": "Venkataraman Lakshmi",
+              "title": "Chair Professor / President  \n  B Howell Griswold Jr. Professor in Geography and International Affairs, Johns Hopkins University; President, AGU Hydrology Section",
+              "image": "people/Gemini_Venkataraman Lakshmi.png"
+            },
+            {
+              "name": "Takashi Oguchi",
+              "title": "Professor / President \n Currently serves as Vice President of the International Association of Geomorphologists (IAG), President of the Japan Geoscience Union (JpGU), and President of the Association of Japanese Geographers  \n Former President of the Japan Society of Geomorphology and the Japan Society for Geographical Information Systems",
+              "image": "people/Gemini_Takaghoshi.png"
+            },
+            {
+              "name": "Former President",
+              "title": "Advisor",
+              "image": "people/Gemini_Former President.png"
+            },
+            {
+              "name": "EME President",
+              "title": "Advisor",
+              "image": "people/Gemini_EMEPresident.png"
+            },
+            {
+              "name": "HUMG",
+              "title": "Advisor",
+              "image": "people/Gemini_HUMG.png"
+            },
+            {
+              "name": "Tran Minh Tien",
+              "title": "Vice President / Professor  \n Vice President of the Vietnam Academy of Agricultural Sciences (VAAS)",
+              "image": "people/Gemini_Tran Minh Tien.png"
+            }
+          ],
+          "teamMembers": [
+            {
+              "image": "people/Gemini_劉說安2.png",
+              "name": "Yuei-An Liou",
+              "title": "Chair Professor",
+              "department": "NCU TGI Drought hub",
+              "expertise": [
+                "<b>Remote Sensing</b>: microwave, thermal infrared, and optical remote sensing; satellite- and airborne-based remote sensing<br><b>Science</b>: boundary layer (micrometeorology), atmospheric science<br><b>Engineering</b>: electrical engineering (electromagnetic waves), GPS meteorology"
+              ],
+              "detailUrl": "https://www.csrsr.ncu.edu.tw/about/professor_info.php?id=4"
+            },
+            {
+              "image": "people/Gemini_Chien_wen_Shen.png",
+              "name": "Chien-Wen Shen",
+              "title": "Professor",
+              "department": "NCU TGI Drought hub",
+              "expertise": [
+                "Information innovation technology applications, supply chain management, decision sciences"
+              ],
+              "detailUrl": "https://ba.mgt.ncu.edu.tw/faculty_txt.php?id=1054"
+            },
+            {
+              "image": "people/Gemini_Cheng-Ling Kou2.png",
+              "name": "Cheng-Ling Kou",
+              "title": "Professor",
+              "department": "NCU TGI Drought hub",
+              "expertise": [
+                "<b>Remote Sensing</b>: hyperspectral and multispectral data fusion, land cover classification, high-temperature analysis<br><b>Science</b>: atmospheric electricity and plasma physics<br><b>Engineering</b>: CubeSats and space optical payloads"
+              ],
+              "detailUrl": "https://scholars.ncu.edu.tw/zh/persons/cheng-ling-kou"
+            },
+            {
+              "image": "people/Gemini_hsu_wen_chin2.png",
+              "name": "Wen-Chin Hsu",
+              "title": "Professor",
+              "department": "NCU TGI Drought hub",
+              "expertise": [
+                "Healthcare information management, e-commerce, human-computer interaction, consumer behavior, intelligent services"
+              ],
+              "detailUrl": "https://im.mgt.ncu.edu.tw/teacher"
+            },
+            {
+              "image": "people/Hsiao-Ting Tseng.jpg",
+              "name": "Hsiao-Ting Tseng",
+              "title": "Associate Professor",
+              "department": "NCU TGI Drought hub",
+              "expertise": [
+                "Social media and social networks, e-commerce, health information systems, human-computer interaction, service science, AI applications and data science"
+              ],
+              "detailUrl": "https://im.mgt.ncu.tw/teacher"
+            },
+            {
+              "image": "people/Gemini_羅月霞 Yueh-Hsia Luo.png",
+              "name": "Yueh-Hsia Luo",
+              "title": "Associate Professor",
+              "department": "NCU TGI Drought hub",
+              "expertise": [
+                "Infection and immunity, nanoparticle immunotoxicity analysis, gut microbiota and immune system"
+              ],
+              "detailUrl": "https://nculs.in.ncu.edu.tw/index.php/Staff/more/id/20/cid/2.html"
+            },
+            {
+              "image": "people/Gemini_徐峻賢Chun-Hsien Hsu.png",
+              "name": "Chun-Hsien Hsu",
+              "title": "Associate Professor",
+              "department": "NCU TGI Drought hub",
+              "expertise": [
+                "Neurolinguistics, computational linguistics, phonetics, morphology, language acquisition, EEG/MEG signal analysis"
+              ],
+              "detailUrl": "https://icn.ncu.edu.tw/2-1-detail.php?id=9"
+            },
+            {
+              "image": "people/Gemini_Shou-Hao Chiang.png",
+              "name": "Shou-Hao Chiang",
+              "title": "Associate Professor",
+              "department": "NCU TGI Drought hub",
+              "expertise": [
+                "Spatial patterns, spatial information analysis, hydrology and landslide modeling, physical geography"
+              ],
+              "detailUrl": "https://www.csrsr.ncu.edu.tw/about/professor_info.php?id=15"
+            }
+          ]
+        }
+      },
+      {
+        "title": "Speakers",
+        "isSpeakers": true,
+        "content": {
+          "plenaryHeading": "Plenary Session Speakers",
+          "sessionHeading": "Session Speakers",
+          "plenary": [
+            {
+              "name": "TBA",
+              "placeholder": true,
+              "slot": "Keynote Lecture I · Oct 28 (Thu.), 09:30–10:10",
+              "topic": "Topic: TBA"
+            },
+            {
+              "name": "TBA",
+              "placeholder": true,
+              "slot": "Keynote Lecture II · Oct 28 (Thu.), 10:30–11:10",
+              "topic": "Topic: TBA"
+            },
+            {
+              "name": "TBA",
+              "placeholder": true,
+              "slot": "Keynote Lecture III · Oct 29 (Fri.), 09:00–09:40",
+              "topic": "Topic: TBA"
+            },
+            {
+              "name": "TBA",
+              "placeholder": true,
+              "slot": "Keynote Lecture IV · Oct 29 (Fri.), 13:00–13:40",
+              "topic": "Topic: TBA"
+            },
+            {
+              "name": "TBA",
+              "placeholder": true,
+              "slot": "Invited Talk · Oct 29 (Fri.), 13:40–14:10",
+              "topic": "Topic: TBA"
+            }
+          ],
+          "sessionGroups": [
+            {
+              "title": "Session I · Theme TBA",
+              "time": "Oct 28 (Thu.), 13:10–15:00",
+              "speakers": [
+                {
+                  "name": "Speakers & Topics TBA"
+                }
+              ]
+            },
+            {
+              "title": "Session II · Theme TBA",
+              "time": "Oct 28 (Thu.), 15:30–17:00",
+              "speakers": [
+                {
+                  "name": "Speakers & Topics TBA"
+                }
+              ]
+            },
+            {
+              "title": "Session III · Theme TBA",
+              "time": "Oct 29 (Fri.), 10:00–11:30",
+              "speakers": [
+                {
+                  "name": "Speakers & Topics TBA"
+                }
+              ]
+            },
+            {
+              "title": "Session IV · Theme TBA",
+              "time": "Oct 29 (Fri.), 14:30–16:15",
+              "speakers": [
+                {
+                  "name": "Speakers & Topics TBA"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Agenda",
+        "isAgenda": true,
+        "content": {
+          "heading": "CESR 2027 Agenda",
+          "venue": "Venue: Center for Space and Remote Sensing Research (CSRSR), National Central University (room TBA)",
+          "columns": {
+            "time": "Time",
+            "event": "Event"
+          },
+          "speakerColumns": {
+            "speaker": "Speakers",
+            "topic": "Topic"
+          },
+          "days": [
+            {
+              "title": "Day 1 - Oct 27 (Wed.) | Registration",
+              "items": [
+                {
+                  "time": "14:00 - 17:00",
+                  "event": "Registration<br>The exact check-in time will be notified individually."
+                }
+              ]
+            },
+            {
+              "title": "Day 2 - Oct 28 (Thu.) | Keynote Lectures & Paper Presentations",
+              "items": [
+                {
+                  "time": "08:30-09:00",
+                  "event": "Registration"
+                },
+                {
+                  "time": "09:00-09:30",
+                  "title": "Opening Ceremony and Group Photo",
+                  "lines": [
+                    "Chair: TBA"
+                  ]
+                },
+                {
+                  "time": "09:30-10:10",
+                  "label": "Keynote Lecture I",
+                  "lines": [
+                    "Speaker: TBA"
+                  ],
+                  "topics": [
+                    "Topic: TBA"
+                  ]
+                },
+                {
+                  "time": "10:10-10:30",
+                  "type": "break",
+                  "event": "Tea Break"
+                },
+                {
+                  "time": "10:30-11:10",
+                  "label": "Keynote Lecture II",
+                  "lines": [
+                    "Speaker: TBA"
+                  ],
+                  "topics": [
+                    "Topic: TBA"
+                  ]
+                },
+                {
+                  "time": "11:10-11:40",
+                  "event": "Achievements and International Collaboration<br>Taiwan and Global Drought Investigation and Research Center (NCU TGI Drought Hub)"
+                },
+                {
+                  "time": "11:40-13:10",
+                  "type": "meal",
+                  "event": "Lunch"
+                },
+                {
+                  "time": "13:10-15:00",
+                  "title": "Session I: Theme TBA",
+                  "lines": [
+                    "Chair: TBA",
+                    "Speakers & Topics: TBA"
+                  ]
+                },
+                {
+                  "time": "15:00-15:30",
+                  "type": "break",
+                  "event": "Tea Break"
+                },
+                {
+                  "time": "15:30-17:00",
+                  "title": "Session II: Theme TBA",
+                  "lines": [
+                    "Chair: TBA",
+                    "Speakers & Topics: TBA"
+                  ]
+                },
+                {
+                  "time": "18:00-20:00",
+                  "type": "meal",
+                  "event": "Dinner (Invited guests)<br>Venue TBA"
+                }
+              ]
+            },
+            {
+              "title": "Day 3 - Oct 29 (Fri.) | Keynote Lectures & Paper Presentations",
+              "items": [
+                {
+                  "time": "09:00-09:40",
+                  "label": "Keynote Lecture III",
+                  "lines": [
+                    "Speaker: TBA"
+                  ],
+                  "topics": [
+                    "Topic: TBA"
+                  ]
+                },
+                {
+                  "time": "09:40-10:00",
+                  "type": "break",
+                  "event": "Tea Break"
+                },
+                {
+                  "time": "10:00-11:30",
+                  "title": "Session III: Theme TBA",
+                  "lines": [
+                    "Chair: TBA",
+                    "Speakers & Topics: TBA"
+                  ]
+                },
+                {
+                  "time": "11:30-13:00",
+                  "type": "meal",
+                  "event": "Lunch"
+                },
+                {
+                  "time": "13:00-13:40",
+                  "label": "Keynote Lecture IV",
+                  "lines": [
+                    "Speaker: TBA"
+                  ],
+                  "topics": [
+                    "Topic: TBA"
+                  ]
+                },
+                {
+                  "time": "13:40-14:10",
+                  "label": "Invited Talk",
+                  "lines": [
+                    "Speaker: TBA"
+                  ],
+                  "topics": [
+                    "Topic: TBA"
+                  ]
+                },
+                {
+                  "time": "14:10-14:30",
+                  "type": "break",
+                  "event": "Tea Break"
+                },
+                {
+                  "time": "14:30-16:15",
+                  "title": "Session IV: Theme TBA",
+                  "lines": [
+                    "Chair: TBA",
+                    "Speakers & Topics: TBA"
+                  ]
+                },
+                {
+                  "time": "16:15-17:00",
+                  "event": "Panel Discussion<br>Closing Ceremony & Group Photo"
+                },
+                {
+                  "time": "18:00-20:00",
+                  "type": "meal",
+                  "event": "Dinner (Invited guests)<br>Venue TBA"
                 }
               ]
             }
