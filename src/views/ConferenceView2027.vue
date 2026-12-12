@@ -252,7 +252,7 @@
                 </b-col>
                 <b-col md="5" class="d-flex align-items-center justify-content-center p-5 registration-qr-panel">
                   <div class="text-center">
-                    <img :src="getImageUrl('qr/qr-registration-2026.png')" :alt="$t('conference2027.registration.qr_alt')" class="qr-code-large img-fluid rounded">
+                    <img :src="getImageUrl('qr/qr-registration-2027.png')" :alt="$t('conference2027.registration.qr_alt')" class="qr-code-large img-fluid rounded">
                     <p class="text-muted small mt-3">{{ $t('conference2027.registration.qr_caption') }}</p>
                   </div>
                 </b-col>
